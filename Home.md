@@ -14,7 +14,7 @@ You will find general guidelines and common use cases of ivul-gpu mini cluster h
 
 # Access
 
-> How can I access the cluster?
+> How can I use the cluster?
 
 ```bash
 $ssh kw14981.cbrc.kaust.edu.sa
