@@ -12,4 +12,14 @@ You will find general guidelines and common use cases of ivul-gpu mini cluster h
 
 4. Launch your jobs.
 
-just four steps? caveat ahead?
+# Access
+
+> How can I access the cluster?
+
+```bash
+$ssh kw14981.cbrc.kaust.edu.sa
+```
+
+If that doesn't work, talk to us in slack.
+
+Just four steps? Caveat ahead?
