@@ -24,7 +24,7 @@ If that doesn't work, talk to us in slack.
 
 # Workflow
 
-Here, it's my advice for developing a cool research project involving the use of a cluster
+a personal advice for developing a cool research project involving the use of a cluster
 
 1. Develop your cool research idea.
 
