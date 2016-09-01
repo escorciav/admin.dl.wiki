@@ -22,8 +22,6 @@ $ssh kw14981.cbrc.kaust.edu.sa
 
 If that doesn't work, talk to us in slack.
 
-Just four steps? Caveat ahead?
-
 # Workflow
 
 Here, it's my advice for developing a cool research project involving the use of a cluster
