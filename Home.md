@@ -24,9 +24,9 @@ If that doesn't work, talk to us in slack.
 
 # Workflow
 
-a personal advice for developing a cool research project involving the use of a cluster
+a personal advice for developing a cool (research) project involving the use of a cluster of computers. Research is between parentheses because this recipe may work with few modifications for other projects.
 
-1. Develop your cool research idea.
+1. Develop your cool (research) idea.
 
   This step does not require to work in the cluster. I usually do it in my workstation to respect other users of the cluster. Once you finish developing and **testing** your app, you are ready for the next step.
 
@@ -36,7 +36,7 @@ a personal advice for developing a cool research project involving the use of a 
 
   Most of the time, we are working on datasets, loading text files, etc. Make sure that the data is in the cluster in the best location.
 
-  TLDR: This is typically done with `scp` or `rsync`. Each cluster is unique so it's possible that you need to move data internally to get the best of the computational resources.
+  TLDR: Do this with `scp` or `rsync`. Be aware that each cluster is unique, so it's possible that you need to move data internally to get the best of the computational resources.
 
 3. Double check software requirements of your work
 
@@ -49,7 +49,7 @@ a personal advice for developing a cool research project involving the use of a 
   Hopefully, the team behind you already installed multiple of the requirements that you need. If not, install them.
 
   TLDR: when your team has not installed the software that you needs, it's when tools like *Anaconda*, *pip*, and *virtualenv* shine more. These can help you to install packages as long as someone else (in the world) writes how to install them.  
-For security and maintainability, you won't be *sudo* user so forget about installing with `sudo apt-get install` or a variant of it. Your alternatives are (a) Compile all your dependencies; (b) Copy binaries compiled for the OS and architecture of your cluster; and (c) Request them to the cluster admin. Keep in mind that the time to get your dependencies from the admin will be directly proportional to the number request divided by the number of cluster maintainers and a function of the experience of admin  😆 😆 😆 .
+For security and maintainability, you won't be *sudo* user so forget about installing with `sudo apt-get install` or a variant of it. Your alternatives are (a) Compile all your dependencies, (b) Copy binaries compiled for the OS and architecture of your cluster, and (c) Request them to the cluster admin. Keep in mind that the time to get your dependencies from the admin will be directly proportional to the number of requests divided by the number of cluster maintainers and a function of the experience of admin  😆 😆 😆 .
 
 5. Install your code
 
@@ -69,7 +69,7 @@ For security and maintainability, you won't be *sudo* user so forget about insta
 
 9. Analyze your results.
 
-  Are they good enough? Habemus paper?
+  Are they good enough? (Habemus paper?)
 
   If yes, abort.
 
