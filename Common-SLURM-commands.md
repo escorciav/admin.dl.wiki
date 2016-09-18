@@ -28,6 +28,17 @@ It seems that launching multiple `conda` instances may [yield to errors](https:/
 
 2. Safety bash sourcing the activation of the environment.
 
+```bash
+while true; do
+  source my_awesome_script_setting_env_vars_XD.sh
+  if [ $? -eq 0 ]; then
+    break;
+  else
+     sleep $[ ( $RANDOM % 10 ) + 1 ]s
+  fi
+done
+```
+
 # Useful URLs
 
 [Resource scheduling in SLURM](http://slurm.schedmd.com/gres.html)
