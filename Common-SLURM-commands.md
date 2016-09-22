@@ -14,6 +14,8 @@ The previous command requests 1 TitanX GPU (`--gres=gpu:titanx:1`) for 1 hour (`
 
 You can get the devices ID for the GPUs assigned by SLURM using the environment variable `CUDA_VISIBLE_DEVICES`.
 
+It seems that you should not use the content of `CUDA_VISIBLE_DEVICES` in your program. Why? check [this example](https://github.com/escorciav/admin.dl/tree/master/slurm/set_device) and the conclusions :wink:
+
 ## Jobs arrays
 
 Allow to submit a collection of similar jobs. You should use the argument `--array` in order to make use of this feat.
