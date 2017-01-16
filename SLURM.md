@@ -22,25 +22,6 @@ Allow to submit a collection of similar jobs. You should use the argument `--arr
 
 Be aware of these environment variables to modularize your script `SLURM_JOB_ID`, `SLURM_ARRAY_JOB_ID `, `SLURM_ARRAY_TASK_ID `.
 
-## Conda environment activation
-
-It seems that launching multiple `conda` instances may [yield to errors](https://github.com/conda/conda/issues/356). I have overcome this kind of error either by one of the two options:
-
-1. Setting up the environment variables (conda, PYTHONPATH, module, etc.) before launching the jobs.
-
-2. Safety bash sourcing the activation of the environment.
-
-```bash
-while true; do
-  source my_awesome_script_setting_env_vars_XD.sh
-  if [ $? -eq 0 ]; then
-    break;
-  else
-     sleep $[ ( $RANDOM % 10 ) + 1 ]s
-  fi
-done
-```
-
 # Useful URLs
 
 [Resource scheduling in SLURM](http://slurm.schedmd.com/gres.html)
