@@ -2,6 +2,16 @@ Welcome to the admin.dl wiki!
 
 You will find general guidelines and common use cases of the ivul-gpu mini cluster here.
 
+# Content
+
+1. [Quickstart](#quickstart)
+
+1. [Access](#access)
+
+1. [Workflow](#workflow)
+
+1. [Storage]()
+
 # Quickstart
 
 1. Join our [slack](https://cbrc-kaust.slack.com) room (vcc). Courtesy of the CBRC-hackers at KAUST.
