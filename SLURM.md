@@ -14,14 +14,24 @@ You can get the devices ID for the GPUs assigned by SLURM using the environment 
 
 It seems that you should not use the content of `CUDA_VISIBLE_DEVICES` in your program. Why? check [this example](https://github.com/escorciav/admin.dl/tree/master/slurm/set_device) and the conclusions :wink:
 
+You can read more about it, [here](http://slurm.schedmd.com/gres.html)
+
 # Jobs arrays
 
 Allow to submit a collection of similar jobs. You should use the argument `--array` in order to make use of this feat.
 
 Be aware of these environment variables to modularize your script `SLURM_JOB_ID`, `SLURM_ARRAY_JOB_ID `, `SLURM_ARRAY_TASK_ID `.
 
-# Useful URLs
+You can read more about it [here](http://slurm.schedmd.com/job_array.html)
 
-[Resource scheduling in SLURM](http://slurm.schedmd.com/gres.html)
+# Multi-core jobs
 
-[Job arrays](http://slurm.schedmd.com/job_array.html)
+Multi-threading is a little bit *confusing* in SLURM. Indeed, it is confusing even without it (Is it multi-core or multi-threading?) :laughing:.
+
+You must enable the flags `-n / --ntasks` and `--ntasks-per-core` before observing multi-core parallelism.
+
+You can read more about it [here](https://slurm.schedmd.com/cpu_management.html).
+
+> Notes
+>- I consider it confusing because SLURM defines its own terminology. However, it is very consistent and reliable once you figure it out.
+> - Not assume anything mentioned here as granted. Try yourself and check
