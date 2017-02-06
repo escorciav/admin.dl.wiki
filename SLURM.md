@@ -35,3 +35,13 @@ You can read more about it [here](https://slurm.schedmd.com/cpu_management.html)
 > Notes
 >- I consider it confusing because SLURM defines its own terminology. However, it is very consistent and reliable once you figure it out.
 > - Not assume anything mentioned here as granted. Try yourself and check
+
+# List detailed information of job
+
+Run it for troubleshooting or if you delete your scripts :wink:
+
+`scontrol show jobid -dd <jobid>`
+
+# Useful URLs
+
+There must be moany websites about this but [**this**](https://rc.fas.harvard.edu/resources/documentation/convenient-slurm-commands/) is really handy. I index some commands from there here :smile:  
