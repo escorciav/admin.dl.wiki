@@ -4,6 +4,7 @@ Head Node zpool has ~ 28TB of space, raidz3 pool, 4/8 disks must die to lose dat
   - `/vcc/software` = Part of zpool on head node.
 
 `/nscratch/$NODE` = `/local/scratch` space on $NODE, usually a SATA based zpool with no redundancy.
+
 `/nssdscratch/$NODE` = `/local/ssdscratch` on $NODE, an SSD based zpool with no redundancy.
 
 # Recommendations
@@ -43,17 +44,3 @@ Head Node zpool has ~ 28TB of space, raidz3 pool, 4/8 disks must die to lose dat
 # Warning
 
 Storage on computing node is configured for max capacity. Thus, we have a enouh space (3-16TB per node). However, there is no redundancy thus **one drive fails and we lose all the data**. Never place precious information in computing node storage and backup that data regularly.
-
-# Deprecated (ask before reliying on this)
-
-On each node & master:
-
-```
-/local/scratch
-/local/zscratch (compressed area)
-/bscratch/skynet
-/home
-/cbrc/[software|modules|slurm]
-```
-
-For `/local/scratch`, each nodes local version will be available on any node at `/nscratch/NODENAME`. That is, you can reach any nodes local scratch from any other node or the master.
