@@ -44,9 +44,25 @@ Head Node zpool has ~ 28TB of space, raidz3 pool, 4/8 disks must die to lose dat
 # Is there enough space on disk to write my data?
 
 `df` is your friend!
-We understand that you can't visit all the nodes so our awesome sysadmin shared the one-line bash command to check the storage available in the nodes.
+We understand that you can't visit all the nodes so our awesome sysadmin (@griznog) shared the one-line bash command to check the storage available in the nodes.
 
 `clush -w $(nodeset -f $(sinfo -h -N --format="%n") ) df -h --output="avail" /local/scratch | grep -v "Avail"`
+
+# IO bound
+
+*Update: May 21, 2017*
+
+We realized that there is serious IO bottleneck in our cluster. It seems that we are limited by the network interconnect and lack of SSD in the head node.
+
+@kapferc wisely recognized that there are free software and programming alternatives to solve it. That means if you write good code and design scalable and robust algorithm, you are less prone to suffer.
+
+In that direction, we reported two successful alternatives to overcome the problem.
+
+  - @griznog showed how to load a dataset in memory and mount it as a filesystem from a tar file. In other words, you just have to add a couple of extra lines to your slurm script, if you are reading from disk.
+
+  - @escorciav tested that having a buffer of loaded data in memory also alleviate the IO bound of our network. You can create a buffer for your program by launching an additional thread in your program.
+
+*Departing words*: We are analyzing the feasibility of buying a better interconnect for our in-house mini cluster.
 
 # Warning
 
