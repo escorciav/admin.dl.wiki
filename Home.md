@@ -27,7 +27,7 @@ You will find general guidelines and common use cases of the ivul-gpu mini clust
 > How can I use the cluster?
 
 ```bash
-$ssh kw14981.cbrc.kaust.edu.sa
+$ssh skynet.cbrc.kaust.edu.sa
 ```
 
 If that doesn't work, talk to us in slack.
