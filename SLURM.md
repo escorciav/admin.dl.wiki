@@ -40,7 +40,29 @@ You can read more about it [here](https://slurm.schedmd.com/cpu_management.html)
 
 Run it for troubleshooting or if you delete your scripts :wink:
 
-`scontrol show jobid -dd <jobid>`
+`scontrol show jobid -dd [jobid]`
+
+# Control the execution of your jobs
+
+## Cancel jobs
+
+`scancel [jobid(s)]`
+
+The (s) means that you can pass multiple e.g. 1_[3-4] will cancel task 3-4 of job-id 1.
+
+## Hold
+
+`scontrol hold [jobid(s)]`
+
+Useful cases:
+- edit your source code or binaries while others jobs are running.
+- give chance to other people.
+
+## Release
+
+Useful after you held your jobs.
+
+`scontrol release [jobid(s)]`
 
 # Useful URLs
 
