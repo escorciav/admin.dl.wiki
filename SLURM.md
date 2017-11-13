@@ -64,6 +64,10 @@ Useful after you held your jobs.
 
 `scontrol release [jobid(s)]`
 
+## Update array throttle
+
+[Check this](https://help.rc.ufl.edu/doc/SLURM_Job_Arrays#Using_scontrol_to_modify_throttling_of_running_array_jobs)
+
 # Useful URLs
 
 There must be moany websites about this but [**this**](https://rc.fas.harvard.edu/resources/documentation/convenient-slurm-commands/) is really handy. I index some commands from there here :smile:  
