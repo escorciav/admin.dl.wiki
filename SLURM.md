@@ -10,9 +10,9 @@ The previous command requests 1 TitanX GPU (`--gres=gpu:titanx:1`) for 1 hour (`
 
 # GPU device ID
 
-You can get the devices ID for the GPUs assigned by SLURM using the environment variable `CUDA_VISIBLE_DEVICES`.
+It seems that SLURM takes care of setting `CUDA_VISIBLE_DEVICES` properly for you, thus you don't have to worry about that. AFAIK, it uses 0 indexed notation. If you request 1 GPU, your device will be the number `0`. You got the pattern, right? if not feel free to ask :wink: .
 
-It seems that you should not use the content of `CUDA_VISIBLE_DEVICES` in your program. Why? check [this example](https://github.com/escorciav/admin.dl/tree/master/slurm/set_device) and the conclusions :wink:
+I tested this in the past. The conclusion was to **not** use the content of `CUDA_VISIBLE_DEVICES` in your program. Why? check [this example](https://github.com/escorciav/admin.dl/tree/master/slurm/set_device) and the conclusions.
 
 You can read more about it, [here](http://slurm.schedmd.com/gres.html)
 
@@ -67,6 +67,11 @@ Useful after you held your jobs.
 ## Update array throttle
 
 [Check this](https://help.rc.ufl.edu/doc/SLURM_Job_Arrays#Using_scontrol_to_modify_throttling_of_running_array_jobs)
+
+## TODO
+
+Commonly used slurm variables in dragon
+Commonly used slurm variables in skynet
 
 # Useful URLs
 
