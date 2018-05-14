@@ -67,7 +67,14 @@ Useful after you held your jobs.
 ## Update array throttle
 
 [Check this](https://help.rc.ufl.edu/doc/SLURM_Job_Arrays#Using_scontrol_to_modify_throttling_of_running_array_jobs)
+## Module
+Commonly used module commands.
 
+- module - shows the list of module commands
+- module purge - unload all modules
+- module avail - shows a list of "available" modules
+- module list - shows a list of loaded modules
+- module load <name> - loads a module
 ## TODO
 
 Commonly used slurm variables in dragon
