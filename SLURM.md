@@ -54,9 +54,15 @@ The (s) means that you can pass multiple e.g. 1_[3-4] will cancel task 3-4 of jo
 
 `scontrol hold [jobid(s)]`
 
+Example:
+
+`scontrol hold 57829_11-80`
+
+in that case the elements `11-80` from the job-array `57829` are held.
+
 Useful cases:
-- edit your source code or binaries while others jobs are running.
-- give chance to other people.
+- edit your config files or code while job was already dispatched.
+- be a nice friend, share cluster with others.
 
 ## Release
 
