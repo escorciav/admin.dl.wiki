@@ -66,7 +66,16 @@ Useful after you held your jobs.
 
 ## Update array throttle
 
-[Check this](https://help.rc.ufl.edu/doc/SLURM_Job_Arrays#Using_scontrol_to_modify_throttling_of_running_array_jobs)
+You can limit and update the number of jobs running concurrently with the following command:
+
+`scontrol update ArrayTaskThrottle=12 JobId=57829`
+
+That will limit the number of concurrent items in the array of the job id `57829` to `12`.
+
+That's useful when no one was using the cluster, but suddenly in the afternoon few people need resources but you are consuming them :wink: 
+
+[Credits](https://help.rc.ufl.edu/doc/SLURM_Job_Arrays#Using_scontrol_to_modify_throttling_of_running_array_jobs)
+
 ## Module
 Commonly used module commands.
 
